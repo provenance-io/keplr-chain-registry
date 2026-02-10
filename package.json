@@ -30,7 +30,7 @@
     "@keplr-wallet/common": "v0.12.272",
     "@keplr-wallet/cosmos": "v0.12.272",
     "@keplr-wallet/types": "v0.12.272",
-    "axios": "^0.27.2",
+    "axios": "^1.13.5",
     "bitcoinjs-lib": "^6.1.7",
     "cors": "^2.8.5",
     "esbuild": "^0.19.5",
